@@ -1,0 +1,4 @@
+*.log
+StaleADAccounts_*.csv
+*.secret
+*.pfx

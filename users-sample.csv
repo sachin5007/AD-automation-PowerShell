@@ -1,0 +1,4 @@
+FirstName,LastName,Username,Department,Title,OU
+Amit,Sharma,asharma,IT,Support Engineer,"OU=Users,DC=example,DC=local"
+Neha,Verma,nverma,Finance,Accountant,"OU=Users,DC=example,DC=local"
+Rahul,Singh,rsingh,HR,HR Executive,"OU=Users,DC=example,DC=local"
